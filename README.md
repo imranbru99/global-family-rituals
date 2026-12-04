@@ -4,7 +4,6 @@ Global Family Rituals is a Global desk. It keeps Ask which calendar (Before you 
 
 The public screen is a **archive** layout in this app's own colours. The admin at `/admin` edits the same records. Login for the demo is `admin@example.com` / `password`.
 
-Zenvo Guide to update it
 
 ## What is on the desk
 
@@ -18,6 +17,9 @@ Zenvo Guide to update it
 ## Limits
 
 Moon-sighted dates and local panchangs can move a day. Indigenous and family knowledge that has not been published for outsiders is not here. This desk does not give medical, legal, or religious rulings.
+
+ZS Guide to update it
+
 
 ## Sources
 
