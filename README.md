@@ -4,6 +4,8 @@ Global Family Rituals is a Global desk. It keeps Ask which calendar (Before you 
 
 The public screen is a **archive** layout in this app's own colours. The admin at `/admin` edits the same records. Login for the demo is `admin@example.com` / `password`.
 
+Zenvo Guide to update it
+
 ## What is on the desk
 
 - **Ask which calendar** (Before you send a greeting, A mixed city). A colleague may keep Diwali, Eid, Christmas, or none. The office party is not their feast. Source: Workplace custom.
